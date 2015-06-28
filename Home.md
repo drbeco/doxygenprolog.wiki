@@ -1,4 +1,4 @@
-#Wiki for DoxygenProlog: pl2dox
+#Wiki for DoxygenProlog: dox4pl
 
 ## A Prolog filter for Doxygen
 
@@ -35,7 +35,7 @@ EXTRACT_ALL             = YES
 EXTRACT_STATIC          = YES
 JAVADOC_AUTOBRIEF       = YES
 FILE_PATTERNS           = *.pl *.prolog
-FILTER_PATTERNS         = *.pl="pl2dox"
+FILTER_PATTERNS         = *.pl="dox4pl"
 USE_MDFILE_AS_MAINPAGE  = README.md
 EXTENSION_MAPPING      += pl=c
 STRIP_CODE_COMMENTS     = NO
