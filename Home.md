@@ -4,9 +4,7 @@
 
 ### Example 1, Family Tree:
 
-####A complete site
-
-Non-stripped source code and doxygen site:
+Non-stripped source code and doxygen site for a classical example of a genealogy tree.
 
 [Family Tree](http://beco.cc/guru/dox/prolog/family/)
 
@@ -48,3 +46,13 @@ STRIP_CODE_COMMENTS     = NO
 #ENABLED_SECTIONS        = DEBUG SKIPCODE
 #OUTPUT_LANGUAGE         = Brazilian
 ~~~
+
+### Example 2, The Wumpus World:
+
+Non-stripped source code and doxygen site. Another classic. An skeleton for you to start.
+
+[Wumpus World](http://beco.cc/guru/dox/prolog/cabecadura/)
+
+####Doxygen (1.8.8) configuration file
+
+Basically the same as above.
